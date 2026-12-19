@@ -537,7 +537,7 @@ The application loads the trained `best.pt` model and connects user input to YOL
 # 🎥 Project Demo
 
 <p align="center">
-  <a href="#">
+  <a href="https://vimeo.com/1256702783">
     <img
       src="images/food-toxicity-demo.png"
       alt="Food Toxicity Detection Demo"
